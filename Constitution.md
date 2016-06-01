@@ -5,7 +5,7 @@ The name of the organization shall be **Python Users Nigeria Group** (*PyUNG*). 
 ## 2. AIMS
 
 The aims of the Group shall be to facilitate and help promote the use of the
-python computer programming language in Nigeria.
+Python computer programming language in Nigeria.
 
 ## 3. OBJECTIVES
 
@@ -106,3 +106,74 @@ Signed by Secretary ... ... ... ... ... ... ... ... ... ... ... ... Date ... ...
 Signed by Treasurer ... ... ... ... ... ... ... ... ... ... ... ... Date ... ... ... ... ... ... ... ... ... ... ... ...
 
 
+* * *
+
+* * *
+
+#  The Python Users Nigeria Group: Constitution
+
+##  Appendix 1 to the Constitution
+
+###  Communications to Members
+
+**Website:**
+
+The Society shall provide and maintain a website at www.pynigeria.org.
+
+**Communications:**
+
+General communications to Members shall be through details posted on the
+Society's website. Formal communications to individual Members may be made by
+e-mail or by post, whichever is appropriate.
+
+**Society Forum:**
+
+The Society's website shall include a forum for Members to post their views
+and opinions. Any such views and opinions shall not be binding on the Society
+or Committee unless formally adopted in accordance with the provisions of the
+Society's Constitution.
+
+* * *
+
+* * *
+
+##  Appendix 2 to the Constitution
+
+###  Initial Functioning of the Society
+
+**Introduction**
+
+The Society is being setup, in the first instance, to facilitate the
+organization and coordination of various Python events and activities in
+Nigeria.
+
+An initial meeting of individuals interested in Python was held in conjunction
+with DjangoGirls Lagos 20th February 2016. Also, mailing list and Slack
+administrators held a number of virtual meetings. At these meetings and during
+subsequent discussions the recognition that a formal organization would be
+required to support subsequent events which led to the formation of The
+PyNigeria Society.
+
+The Constitution to which this document forms an Appendix is a product of this
+recognition. This Appendix outlines how the Society shall function initially
+pending the first Annual General Meeting of the Society.
+
+**Constitution of the Society:**
+
+The Constitution of the Society shall be applicable from**1 May, 2016.**
+
+**Executive Committee:**
+
+The initial Executive Committee has been drawn from those who were nominated
+and voted in the Slack elections and have already taken active roles in the
+community's activities. Its members are:
+
+**Chairperson**: Chukwudi Nwachukwu 
+
+**Vice Chairperson**: Aisha Bello 
+
+**Secretary**: Tosin Damilare James Animashaun 
+
+**Treasurer**: Hamdalah Adetunji 
+
+**Members**: Osayamen Omigie, Tomiwa Orolu, Biola Oyeniyi, Eyitemi Egbejule 

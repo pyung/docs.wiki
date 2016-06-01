@@ -89,7 +89,7 @@ Committee shall be composed until the initial AGM is held.*
 
   1. This Constitution may be amended by a two-thirds majority of those present and eligible to vote at an Annual General Meeting or Extraordinary General Meeting of the Society. 
   2. Amendments to this Constitution shall be proposed by the Committee or by twelve Members or more of the Society in writing in accordance with the provisions set out in paragraph **`7.6`** above. 
-  3. This Constitution is binding from**May 1, 2016**.
+  3. This Constitution is binding from **May 1, 2016**.
 
 *See* "`Appendix 2`: Initial Functioning of the Society" *for information on how
 the Society has come into being and how it shall function during the first six

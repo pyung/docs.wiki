@@ -133,7 +133,7 @@
 
 ----
 
-# **WEEKEND 5**: Go Specialized (Pick a Python Application Domain)
+# **WEEKEND 5**: Go Specialized (Tinkering with Raspberry Pi's)
 ----
 
 
@@ -141,7 +141,7 @@
 ###### REVISION
  - Recap of previous weekend's work
  - Help students with challenges from home tasks
- - Learning about version control (Git)
+ - Students watch inspiring videos of the different things that can be done with Python
  - Students are grouped  and introduced into their chosen areas of interest  
     **Groups:**
     * Web development
@@ -149,16 +149,55 @@
     * Internet of Things (IoT)
     * Game development
 
-### **DAY 2**: (Activities differ in each group)
+### **DAY 2**: (Game Activities differ in each group)
+#### Students watch inspiring videos of the different things that can be done with Python
 #### Web Development:
 * ###### SESSION 1
   - Explain: 'How websites work?'
   - Explain: 'Servers vs Clients (Browsers)'
   - Explain: 'Database, what it's used for, and how it works'
   - Client-side Tools: Intro to HTML, CSS, JS
-  - Server-side Tools: (Name options and teach Flask)
+  
+###### HOME TASK
+  - Build a web page that will generate a page displaying:
+    ```
+    Hello,
+    My name is XYZ
+    ```
+    (`XYZ` _being the student's name_)
+
+#### Data Science:
+* ###### SESSION 2
+  - This tutorial lets the students tell a story with code. It demonstrates the simple use of if/else statements to evaluate user input and generate a cute fairy story. This is a fun way to get started with Python programming that lets you really use your imagination and storytelling abilities! 
+   -Ref (https://www.raspberrypi.org/learning/storytime/) At this point some subtle concepts in data science would be   highlighted
+
+----
+
+#### Game Development:
 
 * ###### SESSION 2
+  - In this resource students will explore the virtual world of Minecraft Pi, the special edition of Minecraft made for Raspberry Pi.You will learn how to control the player, manually build with blocks and use the Python interface to manipulate the world around you. 
+   -Ref (https://www.raspberrypi.org/learning/getting-started-with-minecraft-pi/)
+
+
+#
+#
+----
+
+----
+
+# **WEEKEND 6**:  More Web, Fun and Gaming with the Raspberry Pis
+----
+
+
+### **DAY 1**:
+###### REVISION
+ - Recap of previous weekend's work
+ - Help students with challenges from home tasks
+
+### **DAY 2**: Project Day (_According to groups_)
+#### Web Development:
+ - * ###### SESSION 1
   - Intro to the Flask web development framework
   - Requests and Response
   - View functions
@@ -175,66 +214,17 @@
   - Browse for sqlite database and learn more about it
   - Learn about database table, row, relationships
 ----
-
-#### Data Science:
-* ###### SESSION 1
-  - (_Please fill-in this space_)
-
-* ###### SESSION 2
-  - (_Please fill-in this space_)
-
-* ###### HOME TASK
-  - (_Please fill-in this space_)
-----
-
-#### Internet of Things:
-* ###### SESSION 1
-  - (_Please fill-in this space_)
-
-* ###### SESSION 2
-  - (_Please fill-in this space_)
-
-* ###### HOME TASK
-  - (_Please fill-in this space_)
-----
-
-#### Game Development:
-* ###### SESSION 1
-  - (_Please fill-in this space_)
-
-* ###### SESSION 2
-  - (_Please fill-in this space_)
-
-* ###### HOME TASK
-  - (_Please fill-in this space_)
-
-#
-#
-----
-
-----
-
-# **WEEKEND 6**:  Still Specializing (_Continue with the same Python Application Domain_)
-----
-
-
-### **DAY 1**:
-###### REVISION
- - Recap of previous weekend's work
- - Help students with challenges from home tasks
-
-### **DAY 2**: Project Day (_According to groups_)
-#### Web Development:
- - Learn by building: (_Please fill-in this space with a simple project_)
 ----
 
 #### Data Science:
- - Learn by building: (_Please fill-in this space with a simple project_)
-----
-
-#### Internet of Things:
- - Learn by building: (_Please fill-in this space with a simple project_)
+ - Learn by building:
+- * ###### SESSION 2 
+ -Using sensors and output devices is a great way to make computer programs more interactive. The Raspberry Pi Sense HAT contains a whole set of sensors that can be used to detect movement, which will be used in this activity to take a digital pet for a walk. 
+ -Ref (https://www.raspberrypi.org/learning/pixel-pet/worksheet/)
 ----
 
 #### Game Development:
- - Learn by building: (_Please fill-in this space with a simple project_)
+ - Learn by building: 
+- * ###### SESSION 2 
+  -In this resource students will take more steps with the programming language Python to draw shapes, patterns, and spirals. They will use a module named Turtle. Along the way they will learn how to think in sequences, and use loops to repeat a sequence. This is a great stepping stone from a visual programming language like Scratch to the text-based environment of Python. 
+  -Ref (https://www.raspberrypi.org/learning/turtley-amazing/)

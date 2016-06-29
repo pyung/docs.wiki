@@ -88,6 +88,7 @@
 
 ###### SESSION 2
  - Read from stdin (raw_input, input)
+ - Write a simple guessing game.
 
 ###### HOME TASK
  - Play around with the command line: mkdir C:\projects
@@ -134,6 +135,7 @@
 ----
 
 # **WEEKEND 5**: Go Specialized (Tinkering with Raspberry Pi's)
+
 ----
 
 

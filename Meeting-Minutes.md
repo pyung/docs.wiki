@@ -1,1 +1,0 @@
-Minutes of PyCon Plan. Comm. Meeting
